@@ -8,4 +8,4 @@ java temurin-25.0.5+8.0.LTS
 # regeneration reproducible, which is what the generated-sources-drift job relies on.
 nodejs 26.13.0
 
-just 1.59.0
+just 1.60.0
